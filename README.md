@@ -2,7 +2,7 @@
 
 A small library formalizing strongly regular graphs (SRGs) in Rocq, built on MathComp and coq-graph-theory.
 
-## What's here
+## Manifest
 
 - `main.v` — core definitions (neighborhood, degree, common neighbors, the SRG predicate) and the complement closure theorem
 - `paley.v` — Paley graphs over finite fields are SRG, plus self-complementarity for $q \cong 1 \mathrm{mod} 4$
